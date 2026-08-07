@@ -103,7 +103,7 @@ Exemple de configuration :
 ## 📁 Structure du projet
 
 ```text
-solar-temperature-tracker/
+ceres_weather/
 │
 ├── main.py
 │
