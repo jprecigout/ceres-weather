@@ -1,4 +1,8 @@
-# 🌡️☀️ Solar Temperature & Humidity Tracker
+# 🌡️☀️ Céres Weather : Solar Temperature & Humidity Tracker
+
+<p align="center">
+    <img src="logo.png" alt="Logo" width="200">
+</p>
 
 Céres Weather, Tracker autonome de **température et d'humidité** basé sur un **Raspberry Pi Pico W**, programmé en **MicroPython** et alimenté par énergie solaire.
 
