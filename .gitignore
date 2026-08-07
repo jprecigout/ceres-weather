@@ -1,0 +1,67 @@
+# =========================
+# MicroPython
+# =========================
+
+# Fichiers compilés Python
+*.pyc
+**pycache**/
+*.mpy
+
+# Fichiers temporaires / logs
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Environnement Python local
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Python tooling
+# =========================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Secrets / configuration
+# =========================
+.env
+.env.*
+!.env.example
+secrets.json
+
+# Configuration locale
+config.local.py
+
+# =========================
+# Build / distribution
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Documentation générée
+# =========================
+site/
+docs/_build/
