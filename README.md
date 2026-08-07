@@ -109,7 +109,7 @@ ceres_weather/
 │
 ├── ceres_config.py
 ├── ceres_network.py
-|-- secrets.json
+├── secrets.json
 └── README.md
 ```
 
@@ -128,6 +128,10 @@ Centralise les paramètres du projet en se basant sur le fichier secrets.json.
 ### `ceres_network.py`
 
 Gestion de la connectivité au réseau wifi et au broker MQTT
+
+### `secrets.json`
+
+Stoque toutes les informations (configuration, mot de passe ...)
 
 ---
 
